@@ -1616,6 +1616,87 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 #card-c10 .chart-body{min-width:1050px}#card-c31 .chart-body{min-width:650px}
 .site-footer{display:flex;gap:10px}.section-head{display:block}.section-note{margin-top:10px}
 }
+.chart-card{scroll-margin-top:112px}.phone-rank,.pan-tip,.mobile-label{display:none}
+@media(max-width:900px){
+ .topbar-inner{gap:6px;padding:6px 12px 8px}
+ .chart-header{position:relative;align-items:center}
+ .chart-header>.chart-title-wrap{flex:1 0 100%;padding-right:40px}
+ .chart-header .zoom-btn{position:absolute;top:0;right:0;width:35px;height:35px;font-size:17px}
+ .chart-header .chart-controls{width:100%;gap:7px}
+ .chart-header .pill-group{display:flex;flex-wrap:wrap}
+ .chart-card{min-width:0;overflow:visible}
+ .chart-card.is-zoomed{inset:6px!important;padding:14px;overflow:auto;overscroll-behavior:contain}
+ .chart-card.is-zoomed .chart-header{position:static}
+ .chart-card.is-zoomed .zoom-btn{position:fixed;top:14px;right:15px;z-index:315;background:white}
+ .pill-btn,.chip-btn{min-height:34px;white-space:normal;line-height:1.4}
+ .chart-controls>*{max-width:100%}
+ .pan{max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+ .pan .chart-body{min-width:var(--plot)}
+ .pan-tip{display:block;margin:0 0 6px;color:var(--ink-muted);font-size:11px;text-align:right}
+ .drawer{overscroll-behavior:contain}
+ .drawer>*{flex-shrink:0}
+ .cursor-ring{display:none}
+ .grid-2,.grid-3,.grid-1,.grid-asymmetric,.sandbox-grid,.bridge-grid{min-width:0}
+}
+@media(max-width:680px){
+ html{-webkit-text-size-adjust:100%}
+ .brand{gap:6px}.brand-mark{width:24px;height:24px}
+ .topbar-inner{padding-inline:10px}.nav-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;padding:3px}
+ .tab-btn{font-size:clamp(12px,3.4vw,14px);min-height:36px;line-height:1.2;justify-content:center;letter-spacing:0}
+ .mobile-label{display:inline}.full-label{display:none}
+ .top-actions .method{min-height:33px;font-size:12px;padding:5px 10px}
+ .hero-inner{padding:22px 15px 19px}.hero-top{gap:14px;margin-bottom:16px}
+ .hero-eyebrow{font-size:9px;letter-spacing:.1em;margin-bottom:10px}
+ .hero-title{font-size:clamp(26px,8.3vw,38px);line-height:1.18}
+ .hero-en{font-size:17px;margin-top:3px}.hero-meta-box{padding-left:11px}
+ .hero-desc{font-size:14px;line-height:1.65}
+ .bridge-grid{gap:8px}.bridge-card{padding:10px 13px}
+ .bridge-top{margin-bottom:5px}.bridge-step{letter-spacing:.035em}
+ .bridge-val{font-size:25px}.spark-svg{height:28px}
+ .bridge-sub{gap:3px 6px;margin-top:5px;font-size:11.5px}
+ .bridge-delta{font-size:10px}
+ .container{padding:20px 11px 40px}.section-head{margin:28px 3px 12px;padding-bottom:10px}
+ .section-kicker{letter-spacing:.055em;font-size:10px}
+ .section-title{font-size:19px;line-height:1.4}.section-note{margin-top:5px}
+ .grid-1,.grid-2,.grid-3,.grid-asymmetric{gap:14px}.mt-20{margin-top:14px}
+ .chart-card{padding:13px 11px}.chart-title{font-size:15px;line-height:1.48}
+ .chart-footer{font-size:12px;line-height:1.65;overflow-wrap:anywhere}
+ .chart-title-wrap,.chart-header>*{min-width:0}
+ .chart-title-wrap .sync-pill{white-space:normal;line-height:1.4}
+ .chart-controls>.pill-group,.chart-header>.pill-group{width:100%;border-radius:9px}
+ .pill-btn{flex:1 0 auto;font-size:12px;padding:6px 9px;max-width:100%}
+ .custom-legend{gap:7px 11px}
+ .struct-table{font-size:11.5px}.struct-table th,.struct-table td{padding:8px 2px}
+ .struct-table th{line-height:1.32}.struct-table .swatch{margin-right:3px;width:6px;height:7px}
+ .struct-table td{white-space:nowrap}.struct-table th:first-child{width:25%}
+ .drawer{padding:0 16px 36px;gap:14px;width:100%}
+ .drawer-head{position:sticky;top:0;padding:16px 0 10px;background:var(--surface);z-index:2}
+ .drawer .tool-btn{width:36px;height:36px}.drawer-card{padding:14px}
+ .slider-top,.sim-hero-num,.sim-bar-head{flex-wrap:wrap;gap:5px}
+ .slider-item{padding:10px}.sim-price-big{font-size:30px}
+ input[type=range].cicc-range{margin-block:14px}
+ input[type=range].cicc-range::-webkit-slider-thumb{height:24px;width:24px}
+ .site-footer,.footer-inner{width:100%;display:block}.footer-inner{padding:0}
+ .site-footer{padding:18px 15px 28px}.report-link-btn{margin-top:14px}
+ #card-c10 .chart-body,#c10-vendor-legend{display:none}
+ .phone-rank{display:block}.phone-price{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px 10px;padding:7px 2px;font-size:13px}
+ .phone-price b{font:600 12px var(--font-mono);color:var(--ink)}
+ .phone-track{height:5px;grid-column:1/-1;border-radius:4px;background:var(--line);overflow:hidden}
+ .phone-track i{display:block;height:100%;border-radius:4px}
+ .phone-rank:not(.expanded) .phone-price:nth-child(n+11){display:none}
+ .more-prices{border:1px solid var(--line);border-radius:7px;background:var(--surface-tint);color:var(--cicc-red);font:600 13px var(--font-sans);padding:11px;width:100%;margin-top:8px}
+ #c25-wrap{height:var(--rank-height,720px)!important}
+ .chart-card.is-zoomed .chart-body{height:clamp(320px,60dvh,570px)!important}
+ .chart-card.is-zoomed #c25-wrap{height:var(--rank-height,720px)!important}
+}
+@media(max-width:365px){
+ .brand-title{font-size:13px}.top-actions .method{padding:5px 7px;font-size:11px}
+ .struct-table td,.struct-table th{font-size:10px}.struct-table .swatch{display:none}
+ .bridge-step{font-size:9px}.bridge-jump{font-size:9px}
+}
+@media(prefers-reduced-motion:reduce){.tab-panel.active,.ticker-track{animation:none}}
+@media(max-width:900px){.chart-controls .pill-group{position:static}.chart-header>.chart-title-wrap{box-sizing:border-box}.tab-btn{touch-action:manipulation}}
+@media(max-width:680px){.chip-btn{max-width:100%;overflow-wrap:anywhere}.bridge-card{min-width:0}.chart-card.is-zoomed{padding-bottom:30px}.chart-title-wrap .chart-id{align-self:flex-start}.chart-card.is-zoomed .chart-header .zoom-btn{border-color:var(--line-strong)}}
 </style></head>
 <body>
   <div class="cursor-ring" id="cursorRing"><span class="cursor-text" id="cursorText"></span></div>
@@ -1663,10 +1744,10 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
       <nav class="nav-tabs" id="topNavTabs" role="tablist">
         <div class="nav-glider" id="navGlider"></div>
-        <button class="tab-btn active" data-tab="tab1"><span class="tab-num">01</span>真实Token价格</button>
-        <button class="tab-btn" data-tab="tab2"><span class="tab-num">02</span>Token使用结构</button>
-        <button class="tab-btn" data-tab="tab3"><span class="tab-num">03</span>模型调用结构</button>
-        <button class="tab-btn" data-tab="tab4"><span class="tab-num">04</span>付费模式</button>
+        <button class="tab-btn active" data-tab="tab1"><span class="tab-num">01</span><span class="full-label">真实Token价格</span><span class="mobile-label">价格指数</span></button>
+        <button class="tab-btn" data-tab="tab2"><span class="tab-num">02</span><span class="full-label">Token使用结构</span><span class="mobile-label">用量结构</span></button>
+        <button class="tab-btn" data-tab="tab3"><span class="tab-num">03</span><span class="full-label">模型调用结构</span><span class="mobile-label">模型调用</span></button>
+        <button class="tab-btn" data-tab="tab4"><span class="tab-num">04</span><span class="full-label">付费模式</span><span class="mobile-label">付费模式</span></button>
       </nav>
 
       <div class="top-actions">
@@ -1674,7 +1755,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           <span>⌘ 速查模型/图表</span><span class="kbd">⌘K</span>
         </button>
         <button class="action-btn method" id="openDrawerBtn" data-cursor="METHOD" title="快捷键 M">
-          <span>◎ 测算框架与数据源</span>
+          <span><span class="full-label">◎ 测算框架与数据源</span><span class="mobile-label">框架与来源</span></span>
         </button>
       </div>
     </div>
@@ -1688,7 +1769,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <div>
           <div class="hero-eyebrow">● GLOBAL LLM TOKEN PRICE MONITOR</div>
           <h1 class="hero-title">真实 <span class="accent">Token</span> 价格指数</h1>
-          <div class="hero-en">Real Token Price Index — Tracking the True Cost of Intelligence</div>
+          <div class="hero-en">Real Token Price Index<span class="full-label"> — Tracking the True Cost of Intelligence</span></div>
         </div>
         <div class="hero-meta-box">
           <p class="hero-desc">
@@ -2069,10 +2150,10 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
             <thead>
               <tr>
                 <th>Token 类型</th>
-                <th style="text-align:right">Agent用量</th>
-                <th style="text-align:right">Agent费用</th>
-                <th style="text-align:right">Chat用量</th>
-                <th style="text-align:right">Chat费用</th>
+                <th style="text-align:right">Agent<br class="mobile-label">用量</th>
+                <th style="text-align:right">Agent<br class="mobile-label">费用</th>
+                <th style="text-align:right">Chat<br class="mobile-label">用量</th>
+                <th style="text-align:right">Chat<br class="mobile-label">费用</th>
               </tr>
             </thead>
             <tbody>
@@ -2639,6 +2720,21 @@ const DATA = {"chart1":{"OpenAI":{"log":true,"note":"11月 GPT-6.2 Astra 与12�
 
     // ==================== 4. CHART.JS CICC EXACT STYLING ====================
     Chart.register(ChartDataLabels);
+    if (matchMedia('(max-width:680px)').matches) {
+      Chart.defaults.animation=false;
+      Chart.register({id:'mobileChartFit',beforeInit(chart){
+        const opts=chart.config.options;
+        if(!opts) return;
+        const labels=opts.plugins?.datalabels;
+        if(labels?.display===true && chart.canvas.id!=='chart25')labels.display='auto';
+        if(chart.canvas.id==='chart25') {
+          opts.scales.y.ticks.callback=(n)=>DATA.chart25.multi[n]?.model||'';
+          opts.scales.y.ticks.font.size=10.5;
+          opts.scales.y.ticks.autoSkip=false;
+          opts.scales.x.ticks.maxTicksLimit=4;
+        }
+      }});
+    }
     Chart.defaults.font.family = '"Inter", "Noto Sans SC", sans-serif';
     Chart.defaults.font.size = 11.5;
     Chart.defaults.color = '#4B4944';
@@ -3028,6 +3124,27 @@ const diffPct=(realPrice/DATA.chart30.baseline.at(-1)-1)*100;
         `<span><i class="rect-swatch" style="background:${vColors[v]}"></i>${v}</span>`
       ).join('');
 
+      let list=document.getElementById('phone-prices');
+      if(!list){
+        list=document.createElement('div');list.id='phone-prices';list.className='phone-rank';
+        document.getElementById('chart10').parentElement.after(list);
+      }
+      const peak=Math.max(...items.map(item=>item[c10Wl]),0.00001);
+      list.replaceChildren();
+      items.forEach((item,i)=>{
+        const el=document.createElement('div');el.className='phone-price';
+        const title=document.createElement('span'),num=document.createElement('b'),track=document.createElement('div'),bar=document.createElement('i');
+        title.textContent=item.model;num.textContent='$'+item[c10Wl].toFixed(4);
+        track.className='phone-track';bar.style.background=barColors[i];bar.style.width=(item[c10Wl]/peak*100)+'%';
+        track.append(bar);el.append(title,num,track);list.append(el);
+        el.setAttribute('aria-label',item.vendor+' '+item.model+' '+num.textContent);
+      });
+      if(items.length>10){
+        const more=document.createElement('button');more.className='more-prices';
+        const refresh=()=>{const open=list.classList.contains('expanded');more.textContent=open?'收起列表 ↑':'展开全部 '+items.length+' 款模型 ↓';more.setAttribute('aria-expanded',String(open))};
+        more.onclick=()=>{list.classList.toggle('expanded');refresh();if(!list.classList.contains('expanded'))document.getElementById('card-c10').scrollIntoView({block:'start'})};
+        refresh();list.append(more);
+      }
       if (charts.c10) charts.c10.destroy();
       charts.c10 = new Chart(document.getElementById('chart10'), {
         type: 'bar',
@@ -3560,6 +3677,11 @@ const diffPct=(realPrice/DATA.chart30.baseline.at(-1)-1)*100;
       if (target === 'tab3') initTab3();
       if (target === 'tab4') initTab4();
 
+      if (matchMedia('(max-width:900px)').matches) {
+        const jump=document.getElementById(scrollTargetId||target);
+        requestAnimationFrame(()=>{if(jump)window.scrollTo({top:window.scrollY+jump.getBoundingClientRect().top-document.querySelector('.topbar').offsetHeight-12,behavior:'instant'})});
+        return;
+      }
       if (scrollTargetId) {
         setTimeout(() => {
           const el = document.getElementById(scrollTargetId);
@@ -3674,6 +3796,17 @@ const diffPct=(realPrice/DATA.chart30.baseline.at(-1)-1)*100;
     wirePills('c21-filter', btn => renderChart21(btn.dataset.bfilter));
     wirePills('c25-selector', btn => renderChart25(btn.dataset.view));
 
+    // Narrow viewports: scroll only the plot area, never its controls.
+    for (const [id,width] of Object.entries({chart31:750,chart21:650,chart26:595,chart28:660})) {
+      const plot=document.getElementById(id).parentElement;
+      const pan=document.createElement('div'), tip=document.createElement('div');
+      pan.className='pan'; pan.style.setProperty('--plot',width+'px');
+      pan.tabIndex=0;pan.setAttribute('aria-label','可横向滚动的图表');
+      tip.className='pan-tip';tip.textContent='左右滑动查看全图  ↔';
+      plot.before(tip,pan);pan.append(plot);
+      new ResizeObserver(()=>{tip.hidden=pan.clientWidth>=width;tip.style.display=tip.hidden?'none':''}).observe(pan);
+    }
+    document.getElementById('c25-wrap').style.setProperty('--rank-height', (DATA.chart25.multi.length*27+60)+'px');
     // Boot
     initTab1();
     requestAnimationFrame(() => moveGlider(document.querySelector('#topNavTabs .tab-btn.active')));
